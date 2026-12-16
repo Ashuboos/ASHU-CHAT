@@ -1,0 +1,44 @@
+{
+  "hosting": {
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/node_modules/**",
+      "**/.git/**"
+    ],
+    "headers": [
+      {
+        "source": "/.well-known/assetlinks.json",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      },
+      {
+        "source": "/version.json",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "/post/**",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/reel/**",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/user/**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

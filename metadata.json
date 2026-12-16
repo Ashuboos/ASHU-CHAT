@@ -1,0 +1,6 @@
+{
+  "name": "Ashu Chat",
+  "description": "Chat, share photos and reels, all in one place. Official download page for Ashu Chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
