@@ -4,7 +4,7 @@
   // 1. Wire every Download button to the single APK_LINK defined at the top of index.html
   const apkUrl =
     (typeof window !== 'undefined' && window.APK_LINK) ||
-    'https://github.com/Ashuboos/Ashuchat/releases/download/v1.0.0/Ashu.Chat.app.apk';
+    'https://github.com/Ashuboos/Ashuchat/releases/latest/download/Ashu.Chat.app.apk';
 
   const fileName = apkUrl.split('/').pop() || 'Ashu.Chat.app.apk';
   const downloadLinks = document.querySelectorAll('[data-apk-download]');
